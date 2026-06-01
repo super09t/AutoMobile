@@ -1,0 +1,7 @@
+{
+  "phone_serial": "YOUR_DEVICE_SERIAL",
+  "adb_path": "tools\\platform-tools\\adb.exe",
+  "scrcpy_path": "tools\\scrcpy\\scrcpy.exe",
+  "capture_dir": "captures",
+  "image_dir": "D:\\Automobile\\images"
+}

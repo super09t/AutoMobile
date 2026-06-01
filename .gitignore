@@ -1,0 +1,14 @@
+# Local runtime artifacts
+env/
+__pycache__/
+*.pyc
+
+# Runtime outputs
+captures/
+logs/
+
+# Per-machine config
+config.json
+
+# Optional: downloaded binaries (setup.ps1 can re-install)
+tools/
